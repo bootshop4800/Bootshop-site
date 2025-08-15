@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>The Boot Shop Woodlands</title>
+<meta name="description" content="Expert boot & shoe repair, leather restoration, and sneaker cleaning in Conroe & The Woodlands.">
+<style>
+:root{--bg:#0e0a07;--ink:#f7f3ea;--muted:#d8cdaa;--gold:#e7cf95;--brand:#e3b76a;--line:#2a2118}
+*{box-sizing:border-box}html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:system-ui,Segoe UI,Inter,Roboto,Arial,sans-serif}
+a{color:var(--gold);text-decoration:none}img{max-width:100%;height:auto;display:block}
+nav{position:sticky;top:0;background:rgba(14,10,7,.95);border-bottom:1px solid var(--line);z-index:50}
+nav .wrap{max-width:1200px;margin:0 auto;display:flex;gap:14px;align-items:center;padding:12px 18px}
+nav a{padding:8px 10px;border-radius:10px;color:#f3ede0}nav a:hover{background:#17110d}
+.hero{background:linear-gradient(180deg,rgba(0,0,0,.45),rgba(0,0,0,.55)), url('Images/hero.jpg') center/cover no-repeat;min-height:58vh;display:flex;align-items:center;border-bottom:1px solid var(--line)}
+.container{max-width:1200px;margin:0 auto;padding:28px 18px}
+h1{font-size:clamp(2.1rem,3.6vw,3.2rem);line-height:1.06;margin:.2em 0}.muted{color:var(--muted)}
+.btn{display:inline-block;background:#23170f;border:1px solid var(--line);color:#fff;padding:12px 16px;border-radius:12px;font-weight:800}
+.btn.primary{background:var(--brand);color:#1b120b;border-color:#000}
+.badges{display:flex;gap:12px;margin-top:12px;color:var(--muted);flex-wrap:wrap}
+.badge{border:1px dashed var(--line);padding:6px 10px;border-radius:10px;background:rgba(255,255,255,.04)}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#17110d;border:1px solid var(--line);padding:16px;border-radius:14px}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.gallery img{aspect-ratio:4/3;object-fit:cover}
+form{display:grid;gap:12px}input,textarea,select{width:100%;padding:12px;border-radius:10px;border:1px solid var(--line);background:#111;color:#f5f5f5}
+footer{background:#120c08;border-top:1px solid var(--line);margin-top:26px}
+footer .grid-3{padding:22px 0}.small{font-size:.92rem;color:#f1ead6}
+@media (max-width:980px){.grid-3{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,1fr)}}
+section{scroll-margin-top:70px}
+</style>
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <a href="#home"><strong>The Boot Shop Woodlands</strong></a>
+    <div style="margin-left:auto;display:flex;gap:10px;flex-wrap:wrap">
+      <a href="#services">Services</a>
+      <a href="#gallery">Before/After</a>
+      <a href="#quote">Request Quote</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a class="btn primary" href="#book">Book Now</a>
+    </div>
+  </div>
+</nav>
+
+<header id="home" class="hero">
+  <div class="container">
+    <h1>Expert Boot & Shoe Repair</h1>
+    <p class="muted">From Western exotics to work boots, we restore your favorites—heels to toes—with quality materials and care.</p>
+    <div style="display:flex;gap:12px;flex-wrap:wrap">
+      <a class="btn primary" href="#book">Book Appointment</a>
+      <a class="btn" href="#services">View Services</a>
+    </div>
+    <div class="badges">
+      <span class="badge">✔ Walk-ins welcome</span>
+      <span class="badge">✔ 4800 FM 1488, Conroe, TX 77384</span>
+      <span class="badge">✔ (936) 242-1494</span>
+    </div>
+  </div>
+</header>
+
+<section id="services" class="container">
+  <h2>Services</h2>
+  <div class="grid-3">
+    <div class="card">
+      <h3>Boot & Shoe Repair</h3>
+      <ul>
+        <li>Full & half soles (leather, Vibram)</li>
+        <li>Heels, heel stacks & caps</li>
+        <li>Stitching, patching, welt repair</li>
+        <li>Zippers, eyelets, elastic & hardware</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Luxury Brand Restoration</h3>
+      <ul>
+        <li>Color match & redye (Louboutin, LV, Gucci...)</li>
+        <li>Protective soles for designer heels</li>
+        <li>Handbag strap & lining repair</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Western & Custom</h3>
+      <ul>
+        <li>Exotic boot care & rebuilds</li>
+        <li>Custom belts, straps, patches</li>
+        <li>Orthopedic adjustments & lifts</li>
+      </ul>
+    </div>
+  </div>
+  <p class="small">Don’t see it? Ask—we probably do it.</p>
+</section>
+
+<section id="gallery" class="container">
+  <h2>Before & After</h2>
+  <div class="gallery">
+    <img src="Images/photo1.jpg" alt="repair photo">
+    <img src="Images/photo2.jpg" alt="repair photo">
+    <img src="Images/photo3.jpg" alt="repair photo">
+    <img src="Images/photo4.jpg" alt="repair photo">
+    <img src="Images/photo5.jpg" alt="repair photo">
+    <img src="Images/photo6.jpg" alt="repair photo">
+    <img src="Images/photo7.jpg" alt="repair photo">
+    <img src="Images/photo8.jpg" alt="repair photo">
+  </div>
+</section>
+
+<section id="quote" class="container">
+  <h2>Request a Quote</h2>
+  <div class="card">
+    <p>Every job is different. Tell us what you need and we’ll send a fast, fair quote.</p>
+    <form name="quote" method="POST" data-netlify="true">
+      <input type="hidden" name="form-name" value="quote" />
+      <label>Name<input type="text" name="name" required /></label>
+      <label>Email<input type="email" name="email" required /></label>
+      <label>Phone<input type="tel" name="phone" /></label>
+      <label>Describe the item & issue<textarea name="details" rows="6" placeholder="Brand/model, what happened, what you’d like done." required></textarea></label>
+      <button class="btn primary" type="submit">Request Quote</button>
+    </form>
+  </div>
+</section>
+
+<section id="about" class="container">
+  <h2>About</h2>
+  <div class="grid-3">
+    <div class="card"><h3>Craft over shortcuts</h3><p>We use pro-grade materials and stand behind the work.</p></div>
+    <div class="card"><h3>Up-front pricing</h3><p>Clear quotes before we start.</p></div>
+    <div class="card"><h3>Fast turnaround</h3><p>Most standard repairs back within days; rush available.</p></div>
+  </div>
+  <p class="small" style="margin-top:10px"><strong>Visit us:</strong> 4800 FM 1488, Conroe, TX 77384 • <strong>Hours:</strong> Mon–Fri 9–6, Sat 9–1 (Sun Closed)</p>
+</section>
+
+<section id="contact" class="container">
+  <h2>Contact & Directions</h2>
+  <div class="grid-3">
+    <div class="card">
+      <p><strong>Phone:</strong> <a href="tel:+19362421494">(936) 242-1494</a></p>
+      <p><strong>Email:</strong> <a href="mailto:bootshopwoodlands@gmail.com">bootshopwoodlands@gmail.com</a></p>
+      <p><strong>Instagram:</strong> <a target="_blank" href="https://instagram.com/the_boot_shop_woodlands">@the_boot_shop_woodlands</a></p>
+      <p><strong>Facebook:</strong> <a target="_blank" href="https://www.facebook.com/share/19N1z1SKub/?mibextid=wwXIfr">Facebook Page</a></p>
+    </div>
+    <div class="card" style="grid-column:span 2">
+      <iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        src="https://www.google.com/maps?q=4800%20FM%201488%2C%20Conroe%2C%20TX%2077384&output=embed"
+        style="width:100%;height:360px;border:0"></iframe>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:16px">
+    <form name="contact" method="POST" data-netlify="true">
+      <input type="hidden" name="form-name" value="contact" />
+      <div class="grid-3" style="grid-template-columns:1fr 1fr 1fr;gap:12px">
+        <label>Name<input type="text" name="name" required /></label>
+        <label>Email<input type="email" name="email" required /></label>
+        <label>Phone<input type="tel" name="phone" /></label>
+      </div>
+      <label>Message<textarea name="message" rows="6" required></textarea></label>
+      <button class="btn primary" type="submit">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<section id="book" class="container">
+  <h2>Book an Appointment</h2>
+  <form name="booking" method="POST" data-netlify="true" class="card">
+    <input type="hidden" name="form-name" value="booking" />
+    <div class="grid-3" style="grid-template-columns:1fr 1fr 1fr;gap:12px">
+      <label>Name<input type="text" name="name" required /></label>
+      <label>Email<input type="email" name="email" required /></label>
+      <label>Phone<input type="tel" name="phone" required /></label>
+    </div>
+    <div class="grid-3" style="grid-template-columns:1fr 1fr;gap:12px">
+      <label>Preferred Date<input type="date" name="date" required /></label>
+      <label>Service<select name="service">
+        <option>Boot/Shoe Repair</option><option>Luxury Restoration</option>
+        <option>Western Rebuild</option><option>Sneaker Revive</option><option>Custom Leather</option>
+      </select></label>
+    </div>
+    <label>Details<textarea name="details" rows="6" placeholder="Example: Resole Western boots; include brand/model." required></textarea></label>
+    <button class="btn primary" type="submit">Request Booking</button>
+  </form>
+</section>
+
+<footer>
+  <div class="container small" style="padding:12px 0;">
+    © 2025 The Boot Shop Woodlands. All rights reserved.
+  </div>
+</footer>
+</body>
+</html>
